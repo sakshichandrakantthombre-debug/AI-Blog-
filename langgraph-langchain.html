@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LangGraph & LangChain | AI ByteLedger</title>
+    <meta
+      name="description"
+      content="Explore how LangGraph and LangChain are helping teams build intelligent workflows and graph-based orchestration systems."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container navbar">
+          <a href="index.html" class="brand" aria-label="AI ByteLedger home">
+            <span class="brand-mark">AI</span>
+            <span>AI ByteLedger</span>
+          </a>
+
+          <nav class="nav-links" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="index.html#featured">Featured</a>
+            <a href="index.html#latest">Latest</a>
+            <a href="index.html#newsletter">Newsletter</a>
+          </nav>
+
+          <a class="btn btn-primary" href="index.html#latest">Explore more</a>
+        </div>
+      </header>
+
+      <main class="article-shell">
+        <div class="container article-wrap">
+          <article>
+            <header class="article-header">
+              <span class="tag">LangGraph • LangChain</span>
+              <h1>From prompt chaining to graph orchestration: how AI workflows are evolving.</h1>
+              <div class="article-meta">
+                <span>By AI ByteLedger</span>
+                <span>•</span>
+                <span>June 2026</span>
+                <span>•</span>
+                <span>8 min read</span>
+              </div>
+            </header>
+
+            <div class="article-hero">
+              <img
+                src="assets/langgraph.svg"
+                alt="Graph-based AI orchestration diagram"
+              />
+            </div>
+
+            <div class="article-body">
+              <p>
+                LangChain gave developers a practical way to create LLM workflows by chaining
+                prompts, tools, and retrieval steps. LangGraph takes the next step by treating
+                these flows as stateful graphs with explicit control over decisions, retries,
+                branching, and memory.
+              </p>
+
+              <p>
+                That matters because real AI product work is rarely linear. A workflow may need
+                to branch based on retrieval quality, escalate when confidence drops, loop until a
+                task completes, or handoff to another agent based on the current state.
+              </p>
+
+              <h2>Why graph-based orchestration wins</h2>
+              <p>
+                Traditional chain-based approaches can struggle when task complexity grows.
+                Graphs give the system a map: what state exists, what transitions are allowed,
+                where to pause for human review, and how similar tasks should be handled.
+              </p>
+
+              <ul>
+                <li>Explicit states improve debugging and observability.</li>
+                <li>Branching lets workflows adapt without brittle custom logic.</li>
+                <li>Iteration helps recover from failures and improve quality.</li>
+                <li>Memory layers create more resilient, context-aware behavior.</li>
+              </ul>
+
+              <h2>Why the two frameworks are complementary</h2>
+              <p>
+                LangChain is still a strong foundation for prompt composition, tool abstraction,
+                and retrieval. LangGraph adds the orchestration layer that many production teams
+                need when they move beyond toy demos into dependable systems.
+              </p>
+
+              <p>
+                The result is a workflow architecture that is easier to reason about, easier to
+                trace, and easier to scale as teams add more agents, tools, and business logic.
+              </p>
+
+              <h2>The strategy for teams</h2>
+              <p>
+                If you are designing AI applications, begin with the workflow you want the system to
+                carry out. Then decide whether a simple chain is enough or if you need a graph to model
+                branching, retries, and state transitions. For many real products, the answer is now a graph.
+              </p>
+
+              <div class="article-cta">
+                <a class="btn btn-primary" href="index.html#latest">Back to blog feed</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
